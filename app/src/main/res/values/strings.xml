@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">birz</string>
+    <string name="title_pick_color">Chọn một màu</string>
+    <string name="action_select">Chọn</string>
+    <string name="action_copy">Sao chép</string>
+    <string name="action_copied">Đã sao chép %1$s</string>
+    <string name="action_fullscreen_preview">Xem toàn màn hình</string>
+    <string name="action_close_preview">Đóng</string>
+    <string name="label_hex">HEX</string>
+    <string name="label_rgb">RGB</string>
+    <string name="label_hsl">HSL</string>
+    <string name="label_hsv">HSV</string>
+    <string name="label_argb">ARGB</string>
+    <string name="label_color_codes">Mã màu</string>
+    <string name="error_invalid_hex">Mã HEX không hợp lệ (ví dụ: #4A8A68)</string>
+    <string name="cd_hex_input">Ô nhập mã màu HEX</string>
+    <string name="cd_copy_format">Sao chép mã %1$s</string>
+    <string name="cd_sv_panel">Bảng chọn độ bão hòa và độ sáng màu</string>
+    <string name="cd_hue_slider">Thanh chọn sắc độ màu</string>
+    <string name="cd_color_preview">Xem trước màu %1$s, nhấn để xem toàn màn hình</string>
+</resources>

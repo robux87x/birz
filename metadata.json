@@ -1,0 +1,6 @@
+{
+  "name": "birz",
+  "description": "Ứng dụng chọn màu và xem mã màu HEX, RGB, HSL, HSV, ARGB đơn giản, giao diện tối hiện đại.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
